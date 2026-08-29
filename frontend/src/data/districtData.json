@@ -1,0 +1,366 @@
+{
+  "Meghalaya": {
+    "South Garo Hills": {
+      "lat": 25.302028,
+      "lng": 90.618635,
+      "elevation": 300.0,
+      "topology": "Valley"
+    },
+    "East Khasi Hills": {
+      "lat": 25.577074,
+      "lng": 91.891844,
+      "elevation": 1520.0,
+      "topology": "Hilly"
+    },
+    "Ri-Bhoi": {
+      "lat": 25.798653,
+      "lng": 91.839595,
+      "elevation": 800.0,
+      "topology": "Hilly"
+    },
+    "Jaintia Hills": {
+      "lat": 25.351523,
+      "lng": 92.201536,
+      "elevation": 1200.0,
+      "topology": "Hilly"
+    },
+    "West Khasi Hills": {
+      "lat": 25.547657,
+      "lng": 91.298897,
+      "elevation": 1400.0,
+      "topology": "Hilly"
+    },
+    "West Garo Hills": {
+      "lat": 25.508563,
+      "lng": 90.201779,
+      "elevation": 349.0,
+      "topology": "Hilly"
+    },
+    "East Garo Hills": {
+      "lat": 25.50996,
+      "lng": 90.620844,
+      "elevation": 400.0,
+      "topology": "Hilly"
+    }
+  },
+  "Assam": {
+    "Barpeta": {
+      "lat": 26.319669,
+      "lng": 91.010896,
+      "elevation": 30.0,
+      "topology": "Plains"
+    },
+    "Sivasagar": {
+      "lat": 26.981539,
+      "lng": 94.636562,
+      "elevation": 96.0,
+      "topology": "Plains"
+    },
+    "Dibrugarh": {
+      "lat": 27.473249,
+      "lng": 94.910805,
+      "elevation": 110.0,
+      "topology": "Plains"
+    },
+    "Golaghat": {
+      "lat": 26.520206,
+      "lng": 93.959138,
+      "elevation": 95.0,
+      "topology": "Plains"
+    },
+    "Nagaon": {
+      "lat": 26.35072,
+      "lng": 92.690243,
+      "elevation": 60.0,
+      "topology": "Plains"
+    },
+    "Darrang": {
+      "lat": 26.448525,
+      "lng": 92.16963,
+      "elevation": 43.0,
+      "topology": "Plains"
+    },
+    "Cachar": {
+      "lat": 24.833151,
+      "lng": 92.777124,
+      "elevation": 29.0,
+      "topology": "Plains"
+    },
+    "Jorhat": {
+      "lat": 26.751087,
+      "lng": 94.204965,
+      "elevation": 116.0,
+      "topology": "Plains"
+    },
+    "Tinsukia": {
+      "lat": 27.491586,
+      "lng": 95.355181,
+      "elevation": 116.0,
+      "topology": "Plains"
+    },
+    "Kamrup Metro": {
+      "lat": 26.14431,
+      "lng": 91.736576,
+      "elevation": 52.0,
+      "topology": "Plains"
+    },
+    "Sonitpur": {
+      "lat": 26.630842,
+      "lng": 92.800186,
+      "elevation": 48.0,
+      "topology": "Plains"
+    },
+    "Lakhimpur": {
+      "lat": 27.240424,
+      "lng": 94.098428,
+      "elevation": 102.0,
+      "topology": "Plains"
+    },
+    "Karbi Anglong": {
+      "lat": 25.961357,
+      "lng": 93.560296,
+      "elevation": 650.0,
+      "topology": "Hilly"
+    },
+    "Kokrajhar": {
+      "lat": 26.400243,
+      "lng": 90.270747,
+      "elevation": 35.0,
+      "topology": "Plains"
+    },
+    "Dima Hasao": {
+      "lat": 25.479044,
+      "lng": 93.010263,
+      "elevation": 700.0,
+      "topology": "Hilly"
+    }
+  },
+  "Mizoram": {
+    "Aizawl": {
+      "lat": 23.727699,
+      "lng": 92.718142,
+      "elevation": 1132.0,
+      "topology": "Hilly"
+    },
+    "Serchhip": {
+      "lat": 23.334297,
+      "lng": 92.850267,
+      "elevation": 899.0,
+      "topology": "Hilly"
+    },
+    "Kolasib": {
+      "lat": 24.218354,
+      "lng": 92.682156,
+      "elevation": 800.0,
+      "topology": "Hilly"
+    },
+    "Lunglei": {
+      "lat": 22.880845,
+      "lng": 92.730616,
+      "elevation": 722.0,
+      "topology": "Hilly"
+    },
+    "Champhai": {
+      "lat": 23.468522,
+      "lng": 93.32892,
+      "elevation": 1678.0,
+      "topology": "Hilly"
+    },
+    "Lawngtlai": {
+      "lat": 22.529429,
+      "lng": 92.901542,
+      "elevation": 500.0,
+      "topology": "Hilly"
+    }
+  },
+  "Nagaland": {
+    "Tuensang": {
+      "lat": 26.272662,
+      "lng": 94.832036,
+      "elevation": 1371.0,
+      "topology": "Hilly"
+    },
+    "Mon": {
+      "lat": 26.74836,
+      "lng": 95.047238,
+      "elevation": 897.0,
+      "topology": "Hilly"
+    },
+    "Kohima": {
+      "lat": 25.670041,
+      "lng": 94.101907,
+      "elevation": 1444.0,
+      "topology": "Hilly"
+    },
+    "Dimapur": {
+      "lat": 25.898043,
+      "lng": 93.720634,
+      "elevation": 260.0,
+      "topology": "Valley"
+    },
+    "Mokokchung": {
+      "lat": 26.319195,
+      "lng": 94.519322,
+      "elevation": 1325.0,
+      "topology": "Hilly"
+    },
+    "Wokha": {
+      "lat": 26.101336,
+      "lng": 94.267005,
+      "elevation": 1313.0,
+      "topology": "Hilly"
+    },
+    "Zunheboto": {
+      "lat": 25.969743,
+      "lng": 94.518754,
+      "elevation": 1350.0,
+      "topology": "Hilly"
+    }
+  },
+  "Arunachal Pradesh": {
+    "Papum Pare": {
+      "lat": 27.092481,
+      "lng": 93.601238,
+      "elevation": 750.0,
+      "topology": "Hilly"
+    },
+    "East Siang": {
+      "lat": 28.069416,
+      "lng": 95.322252,
+      "elevation": 180.0,
+      "topology": "Valley"
+    },
+    "Changlang": {
+      "lat": 27.125465,
+      "lng": 95.730581,
+      "elevation": 200.0,
+      "topology": "Valley"
+    },
+    "West Kameng": {
+      "lat": 27.329445,
+      "lng": 92.320315,
+      "elevation": 1600.0,
+      "topology": "Hilly"
+    },
+    "Tawang": {
+      "lat": 27.585796,
+      "lng": 91.873382,
+      "elevation": 2669.0,
+      "topology": "Hilly"
+    },
+    "Lower Subansiri": {
+      "lat": 27.604973,
+      "lng": 93.800644,
+      "elevation": 600.0,
+      "topology": "Hilly"
+    }
+  },
+  "Manipur": {
+    "Imphal West": {
+      "lat": 24.810764,
+      "lng": 93.930006,
+      "elevation": 786.0,
+      "topology": "Valley"
+    },
+    "Thoubal": {
+      "lat": 24.630303,
+      "lng": 93.999813,
+      "elevation": 780.0,
+      "topology": "Valley"
+    },
+    "Senapati": {
+      "lat": 25.267779,
+      "lng": 94.020818,
+      "elevation": 1465.0,
+      "topology": "Hilly"
+    },
+    "Imphal East": {
+      "lat": 24.812344,
+      "lng": 93.95054,
+      "elevation": 786.0,
+      "topology": "Valley"
+    },
+    "Tamenglong": {
+      "lat": 25.080064,
+      "lng": 93.508767,
+      "elevation": 1250.0,
+      "topology": "Hilly"
+    },
+    "Churachandpur": {
+      "lat": 24.327963,
+      "lng": 93.6613,
+      "elevation": 914.0,
+      "topology": "Hilly"
+    },
+    "Bishnupur": {
+      "lat": 24.631485,
+      "lng": 93.77062,
+      "elevation": 780.0,
+      "topology": "Valley"
+    }
+  },
+  "Tripura": {
+    "Unakoti": {
+      "lat": 24.371162,
+      "lng": 92.095204,
+      "elevation": 40.0,
+      "topology": "Plains"
+    },
+    "North Tripura": {
+      "lat": 24.329229,
+      "lng": 92.020731,
+      "elevation": 30.0,
+      "topology": "Plains"
+    },
+    "Dhalai": {
+      "lat": 23.949868,
+      "lng": 91.891709,
+      "elevation": 125.0,
+      "topology": "Valley"
+    },
+    "West Tripura": {
+      "lat": 23.830539,
+      "lng": 91.286908,
+      "elevation": 15.0,
+      "topology": "Plains"
+    },
+    "South Tripura": {
+      "lat": 23.366992,
+      "lng": 91.472089,
+      "elevation": 25.0,
+      "topology": "Plains"
+    },
+    "Khowai": {
+      "lat": 24.069726,
+      "lng": 91.600648,
+      "elevation": 50.0,
+      "topology": "Plains"
+    }
+  },
+  "Sikkim": {
+    "South Sikkim": {
+      "lat": 27.161506,
+      "lng": 88.347361,
+      "elevation": 1315.0,
+      "topology": "Hilly"
+    },
+    "East Sikkim": {
+      "lat": 27.330488,
+      "lng": 88.610379,
+      "elevation": 1650.0,
+      "topology": "Hilly"
+    },
+    "West Sikkim": {
+      "lat": 27.196433,
+      "lng": 88.248539,
+      "elevation": 1780.0,
+      "topology": "Hilly"
+    },
+    "North Sikkim": {
+      "lat": 27.902084,
+      "lng": 88.558372,
+      "elevation": 2700.0,
+      "topology": "Hilly"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "fallback_weights": {
+    "clinical_video_xray": {"clinical": 0.2, "video": 0.3, "xray": 0.5},
+    "clinical_video": {"clinical": 0.45, "video": 0.55},
+    "clinical_xray": {"clinical": 0.3, "xray": 0.7},
+    "video_xray": {"video": 0.35, "xray": 0.65},
+    "clinical_only": {"clinical": 1.0},
+    "video_only": {"video": 1.0},
+    "xray_only": {"xray": 1.0}
+  }
+}

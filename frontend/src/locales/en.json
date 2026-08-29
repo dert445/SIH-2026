@@ -1,0 +1,17 @@
+{
+  "appTitle": "OA Screening Tool",
+  "patients": "Patients",
+  "newScreening": "New Screening",
+  "name": "Name",
+  "age": "Age",
+  "gender": "Gender",
+  "occupation": "Occupation",
+  "location": "Location",
+  "painScore": "Pain Score (0-10)",
+  "mobilityScore": "Mobility Score (0-10)",
+  "submit": "Submit",
+  "riskLow": "Low Risk",
+  "riskModerate": "Moderate Risk",
+  "riskHigh": "High Risk",
+  "offlineNotice": "You are offline. This screening will sync automatically once connected."
+}

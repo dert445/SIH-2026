@@ -1,0 +1,17 @@
+{
+  "canonical_fusion_classes": ["Normal", "Early", "Moderate", "Severe"],
+  "clinical": {
+    "source": "derived_from_eta_formula_in_predict.py",
+    "classes": ["Early", "Moderate", "Severe"],
+    "native_predict_proba": false
+  },
+  "video": {
+    "source": "models/video/pose_labels.npy",
+    "classes": ["Early", "Moderate", "Normal", "Severe"]
+  },
+  "xray": {
+    "source": "xray image/main.py sparse grade labels",
+    "classes": ["0", "1", "2", "3", "4"],
+    "output_type": "logits"
+  }
+}

@@ -1,0 +1,379 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  background: #f5f7fa;
+  color: #1a1a1a;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background: #1f6f5c;
+  color: white;
+}
+
+.app-title {
+  color: white;
+  text-decoration: none;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.btn-primary {
+  background: #1f6f5c;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.patient-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.patient-table th, .patient-table td {
+  text-align: left;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.badge {
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.badge-low { background: #d4edda; color: #256029; }
+.badge-moderate { background: #fff3cd; color: #856404; }
+.badge-high { background: #f8d7da; color: #842029; }
+.badge-unknown { background: #e5e5e5; color: #555; }
+
+.screening-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 500px;
+}
+
+.screening-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-weight: 500;
+}
+
+.screening-form input, .screening-form select {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.notice {
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.notice-success { background: #d4edda; color: #256029; }
+.notice-info { background: #fff3cd; color: #856404; }
+
+.error {
+  color: #842029;
+}
+
+.toggle-group {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.toggle-group legend {
+  font-weight: 600;
+  padding: 0 0.3rem;
+}
+
+.checkbox-label {
+  flex-direction: row !important;
+  align-items: center;
+  gap: 0.5rem !important;
+  font-weight: normal !important;
+}
+
+.checkbox-label input {
+  width: auto;
+}
+
+.gps-info {
+  background: #eef6f3;
+  border-radius: 6px;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.85rem;
+  color: #1f6f5c;
+}
+
+
+/* Local KOA assessment flow */
+body {
+  background: #ffffff;
+}
+
+main {
+  width: 100%;
+}
+
+.assessment-page {
+  animation: pageFade 180ms ease-out;
+}
+
+.flow-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  color: #52605a;
+  font-weight: 600;
+}
+
+.clean-panel {
+  width: min(100%, 560px);
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #e5ebe8;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 10px 28px rgba(24, 39, 75, 0.08);
+}
+
+.clean-panel h1 {
+  margin: 0 0 1rem;
+  font-size: 1.45rem;
+  line-height: 1.2;
+}
+
+.choice-panel {
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.choice-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.choice-button,
+.btn-secondary,
+.btn-danger {
+  border: 1px solid #cfd9d5;
+  background: #ffffff;
+  color: #18332b;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.choice-button {
+  min-height: 88px;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.choice-button:hover,
+.btn-secondary:hover {
+  border-color: #1f6f5c;
+  color: #1f6f5c;
+}
+
+.btn-danger {
+  background: #b42318;
+  border-color: #b42318;
+  color: #ffffff;
+}
+
+.file-input {
+  width: 100%;
+  margin-bottom: 1rem;
+  border: 1px dashed #b9c8c2;
+  border-radius: 8px;
+  padding: 1rem;
+  background: #fbfdfc;
+}
+
+.camera-panel {
+  width: min(100%, 680px);
+}
+
+.short-help {
+  margin: -0.25rem 0 0.8rem;
+  color: #52605a;
+}
+
+.camera-preview {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  max-height: 68vh;
+  object-fit: cover;
+  background: #f1f5f3;
+  border: 1px solid #dce5e1;
+  border-radius: 8px;
+}
+
+.dual-display {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+  margin-bottom: 0.5rem;
+}
+
+.dual-display .camera-preview {
+  flex: 1;
+  width: calc(50% - 0.5rem);
+  max-height: 50vh;
+}
+
+.action-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 0.75rem;
+  margin-top: 0.9rem;
+}
+
+.report {
+  width: min(100%, 720px);
+}
+
+.report .eyebrow {
+  margin: 0;
+  color: #1f6f5c;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+}
+
+.report h1 {
+  margin: 0.2rem 0 0.25rem;
+  font-size: 2rem;
+}
+
+.confidence {
+  margin: 0 0 1rem;
+  color: #52605a;
+}
+
+.availability {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.availability span {
+  border: 1px solid #e1e8e5;
+  border-radius: 6px;
+  padding: 0.55rem 0.7rem;
+  background: #fbfdfc;
+  font-size: 0.92rem;
+}
+
+.prob-block {
+  border-top: 1px solid #edf1ef;
+  padding: 0.85rem 0;
+}
+
+.prob-block h2 {
+  margin: 0 0 0.45rem;
+  font-size: 1rem;
+}
+
+.prob-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.25rem 0;
+}
+
+.prob-row strong {
+  color: #1f6f5c;
+}
+
+.muted {
+  color: #718078;
+}
+
+.disclaimer {
+  background: #fff8e6;
+  border: 1px solid #f1dfaa;
+  border-radius: 6px;
+  padding: 0.75rem;
+  color: #6f5100;
+}
+
+.notice-error {
+  background: #f8d7da;
+  color: #842029;
+}
+
+@keyframes pageFade {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 640px) {
+  .app-header {
+    padding: 0.85rem 1rem;
+  }
+
+  main {
+    padding: 1rem;
+  }
+
+  .screening-form,
+  .clean-panel {
+    max-width: none;
+    width: 100%;
+  }
+
+  .choice-grid {
+    grid-template-columns: 1fr;
+  }
+}

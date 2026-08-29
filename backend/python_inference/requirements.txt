@@ -1,0 +1,11 @@
+fastapi>=0.111
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+numpy
+pandas
+scikit-learn
+joblib
+tensorflow
+opencv-python
+mediapipe
+pillow

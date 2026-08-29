@@ -1,0 +1,17 @@
+{
+  "appTitle": "ओए स्क्रीनिंग टूल",
+  "patients": "रोगी",
+  "newScreening": "नई जांच",
+  "name": "नाम",
+  "age": "उम्र",
+  "gender": "लिंग",
+  "occupation": "व्यवसाय",
+  "location": "स्थान",
+  "painScore": "दर्द स्कोर (0-10)",
+  "mobilityScore": "गतिशीलता स्कोर (0-10)",
+  "submit": "जमा करें",
+  "riskLow": "कम जोखिम",
+  "riskModerate": "मध्यम जोखिम",
+  "riskHigh": "उच्च जोखिम",
+  "offlineNotice": "आप ऑफ़लाइन हैं। कनेक्ट होते ही यह जांच स्वतः सिंक हो जाएगी।"
+}
